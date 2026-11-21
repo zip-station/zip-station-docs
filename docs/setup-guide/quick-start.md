@@ -31,12 +31,16 @@ Alternatively, you can download just the two files you need directly from the [G
 cp .env.example .env
 ```
 
-Open `.env` and fill in your Firebase credentials:
+Open `.env` and fill in your Firebase credentials, a database password and an encryption key:
 
 ```env
 FIREBASE_PROJECT_ID=your-project-id
 FIREBASE_API_KEY=your-api-key
+MONGO_PASSWORD=   # generate with: openssl rand -hex 32
+ENCRYPTION_KEY=   # generate with: openssl rand -base64 32
 ```
+
+`MONGO_PASSWORD` is required. Zip Station won't start without it.
 
 ### 3. Start the Services
 

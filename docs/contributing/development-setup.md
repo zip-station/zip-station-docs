@@ -72,4 +72,4 @@ pnpm dev
 
 - SPA: `http://localhost:3000`
 - API: `http://localhost:5100`
-- MongoDB: `localhost:27017`
+- MongoDB: `localhost:27017` (the dev compose file runs MongoDB without authentication and binds it to `127.0.0.1`; production requires `MONGO_PASSWORD`)
