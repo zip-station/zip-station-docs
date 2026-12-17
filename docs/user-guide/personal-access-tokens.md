@@ -64,7 +64,7 @@ More tools will arrive in subsequent versions.
 
 ## How AI-written content is labelled
 
-Story comments and ticket messages (replies and internal notes) written through a token still belong to you, so permissions, deleting your own comments and reports work as usual. They are shown as **"Token name · for Your Name"** with a small **AI** badge, so your team can tell them apart from things you typed yourself. The label uses the name you gave the token, so a descriptive name like *Claude* helps.
+Story comments and ticket messages (replies and internal notes) written through a token still belong to you, so permissions, deleting your own comments and reports work as usual. They show your name with a small **AI** badge, so your team can tell them apart from things you typed yourself. Hover over the name to see which token wrote it (the name you gave the token, so a descriptive name like *Claude* helps).
 
 Replies emailed to customers still go out under your name, without the label. Content written before this change isn't labelled.
 
