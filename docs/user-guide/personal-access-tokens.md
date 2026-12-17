@@ -62,6 +62,12 @@ After running the command above, open Claude Code and ask: *"What's my Zip Stati
 
 More tools will arrive in subsequent versions.
 
+## How AI-written content is labelled
+
+Story comments and ticket messages (replies and internal notes) written through a token still belong to you, so permissions, deleting your own comments and reports work as usual. They show your name with a small **AI** badge, so your team can tell them apart from things you typed yourself. Hover over the name to see which token wrote it (the name you gave the token, so a descriptive name like *Claude* helps).
+
+Replies emailed to customers still go out under your name, without the label. Content written before this change isn't labelled.
+
 ## Other MCP clients
 
 The same URL + bearer-token pattern works for any MCP client that supports the HTTP transport, including:
